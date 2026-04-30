@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+}
+.navbar{
+    background: black;
+}
+.nav-link{
+    color: aliceblue;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
